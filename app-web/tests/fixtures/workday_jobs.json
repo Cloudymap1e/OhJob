@@ -1,0 +1,19 @@
+{
+  "total": 2,
+  "jobPostings": [
+    {
+      "title": "Principal Engineer",
+      "externalPath": "/job/Tower-02-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Principal-Engineer_R0000435428-1",
+      "locationsText": "Tower 02, Manyata Embassy Business Park, Bangalore 540065",
+      "postedOn": "Posted Today",
+      "bulletFields": ["R0000435428"]
+    },
+    {
+      "title": "Senior Data Scientist",
+      "externalPath": "/job/Brooklyn-Park-MN-55445/Senior-Data-Scientist_R0000435150",
+      "locationsText": "Brooklyn Park, MN 55445",
+      "postedOn": "Posted Today",
+      "bulletFields": ["R0000435150"]
+    }
+  ]
+}

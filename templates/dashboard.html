@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+{% block title %}Dashboard | OhJob{% endblock %}
+{% block content %}
+<section class="panel">
+  <h2>Overview</h2>
+  <p>Profile items: <strong>{{ data.profile_item_count }}</strong></p>
+  <p>Role presets:</p>
+  <div class="chips">
+    {% for preset in data.presets %}
+      <span class="chip">{{ preset }}</span>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="grid-2">
+  <article class="panel">
+    <h3>Ingest Job Description</h3>
+    <p>Use API endpoints for ingestion. Example:</p>
+    <pre>POST /jobs/ingest {"source_type":"text","text":"..."}</pre>
+  </article>
+  <article class="panel">
+    <h3>Generate Resume</h3>
+    <p>Use:</p>
+    <pre>POST /tailor/generate {"job_id":"...","preset":"backend_engineer"}</pre>
+  </article>
+</section>
+
+<section class="panel">
+  <h2>Recent Snapshots</h2>
+  <table>
+    <thead>
+      <tr><th>ID</th><th>Preset</th><th>Status</th><th>Created</th></tr>
+    </thead>
+    <tbody>
+      {% for item in data.recent_resumes %}
+      <tr>
+        <td><a href="/resumes/{{ item.id }}">{{ item.id }}</a></td>
+        <td>{{ item.preset }}</td>
+        <td>{{ item.status }}</td>
+        <td>{{ item.created_at }}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</section>
+{% endblock %}

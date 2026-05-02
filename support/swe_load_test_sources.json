@@ -1,0 +1,45 @@
+{
+  "sources": [
+    {"adapter":"greenhouse","company":"Ever","source_url":"https://job-boards.greenhouse.io/ever","enabled":true},
+    {"adapter":"greenhouse","company":"Vercel","source_url":"https://job-boards.greenhouse.io/vercel","enabled":true},
+    {"adapter":"greenhouse","company":"Figma","source_url":"https://boards.greenhouse.io/figma","enabled":true},
+
+    {"adapter":"lever","company":"Quest Analytics","source_url":"https://jobs.lever.co/questanalytics","enabled":true},
+    {"adapter":"lever","company":"Mistral AI","source_url":"https://jobs.lever.co/mistral","enabled":true},
+    {"adapter":"lever","company":"Alignerr","source_url":"https://jobs.lever.co/labelbox","enabled":true},
+
+    {"adapter":"ashby","company":"DeepL","source_url":"https://jobs.ashbyhq.com/DeepL","enabled":true},
+    {"adapter":"ashby","company":"Retool","source_url":"https://jobs.ashbyhq.com/Retool","enabled":true},
+    {"adapter":"ashby","company":"Ashby","source_url":"https://jobs.ashbyhq.com/ashby","enabled":true},
+
+    {"adapter":"smartrecruiters","company":"Canva","source_url":"https://careers.smartrecruiters.com/Canva","enabled":true},
+    {"adapter":"smartrecruiters","company":"HelloFresh","source_url":"https://careers.smartrecruiters.com/HelloFresh","enabled":true},
+    {"adapter":"smartrecruiters","company":"Visa","source_url":"https://careers.smartrecruiters.com/Visa","enabled":true},
+
+    {"adapter":"icims","company":"Microsoft","source_url":"https://jobs-microsoft.icims.com/jobs/search?ss=1","enabled":true},
+    {"adapter":"icims","company":"USAP","source_url":"https://careers-usap.icims.com/jobs/search?ss=1","enabled":true},
+    {"adapter":"icims","company":"Ulta Beauty","source_url":"https://fdcnmcareers-ulta.icims.com/jobs/search?ss=1","enabled":true},
+
+    {"adapter":"jobvite","company":"Security Finance","source_url":"https://jobs.jobvite.com/careers/securityfinance/jobs","enabled":true},
+    {"adapter":"jobvite","company":"Biote","source_url":"https://jobs.jobvite.com/biote","enabled":true},
+    {"adapter":"jobvite","company":"Point of Rental Software","source_url":"https://jobs.jobvite.com/careers/pointofrental/jobs","enabled":true},
+
+    {"adapter":"workable","company":"OysterHR","source_url":"https://apply.workable.com/oysterhr/","enabled":true},
+    {"adapter":"workable","company":"DAYBREAKER","source_url":"https://apply.workable.com/daybreaker/","enabled":true},
+
+    {"adapter":"recruitee","company":"Auditdata","source_url":"https://auditdata.recruitee.com/","enabled":true},
+    {"adapter":"recruitee","company":"Sword Group","source_url":"https://swordtech.recruitee.com/open-positions","enabled":true},
+    {"adapter":"recruitee","company":"Full Creative","source_url":"https://fullcreative.recruitee.com/open-positions","enabled":true},
+
+    {"adapter":"teamtailor","company":"Teamtailor","source_url":"https://career.teamtailor.com/jobs","enabled":true},
+    {"adapter":"teamtailor","company":"Sessions","source_url":"https://sessions.teamtailor.com/jobs","enabled":true},
+    {"adapter":"teamtailor","company":"Fully","source_url":"https://fully.teamtailor.com/jobs","enabled":true},
+
+    {"adapter":"personio","company":"Timify","source_url":"https://timify.jobs.personio.de/","enabled":true},
+    {"adapter":"personio","company":"Getsafe","source_url":"https://getsafe.jobs.personio.de/","enabled":true},
+    {"adapter":"personio","company":"7Mind","source_url":"https://7mind.jobs.personio.de/","enabled":true},
+
+    {"adapter":"workday","company":"Target","source_url":"https://target.wd5.myworkdayjobs.com/targetcareers","enabled":false},
+    {"adapter":"indeed","company":"Indeed Search (Rust Backend Engineer)","source_url":"https://www.indeed.com/jobs?q=rust+backend+engineer&l=Remote","enabled":false}
+  ]
+}

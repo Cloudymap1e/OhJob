@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+{% block title %}Resume Detail | OhJob{% endblock %}
+{% block content %}
+<section class="panel">
+  <h2>{{ detail.snapshot.preset }}</h2>
+  <p class="subtle"><a href="/resumes">Back to resume options</a></p>
+  <p><strong>Snapshot:</strong> {{ detail.snapshot.id }}</p>
+  <p>Preset: {{ detail.snapshot.preset }}</p>
+  <p>Status: {{ detail.snapshot.status }}</p>
+  <p>Created: {{ detail.snapshot.created_at }}</p>
+</section>
+
+<section class="split-view">
+  <article class="panel pane">
+    <h3>Source (LaTeX EN)</h3>
+    <pre class="code-block">{{ detail.latex_en }}</pre>
+    <details>
+      <summary>Show Chinese source</summary>
+      <pre class="code-block">{{ detail.latex_zh }}</pre>
+    </details>
+  </article>
+
+  <article class="panel pane">
+    <h3>Compiled Preview</h3>
+    <object class="pdf-preview" data="/resumes/{{ detail.snapshot.id }}/compiled" type="application/pdf">
+      <p>
+        PDF preview unavailable in this browser.
+        <a href="/resumes/{{ detail.snapshot.id }}/compiled">Open compiled PDF</a>
+      </p>
+    </object>
+  </article>
+</section>
+
+<section class="panel">
+  <h2>Selection Provenance</h2>
+  <table>
+    <thead>
+      <tr><th>Profile Item</th><th>Score</th><th>Reasons</th><th>Locked</th></tr>
+    </thead>
+    <tbody>
+      {% for s in detail.selections %}
+      <tr>
+        <td>{{ s.profile_item_id }}</td>
+        <td>{{ s.score }}</td>
+        <td>{{ s.reason_codes|join(", ") }}</td>
+        <td>{{ s.locked_by_user }}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</section>
+{% endblock %}

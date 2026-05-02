@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+  <meta http-equiv="Pragma" content="no-cache" />
+  <meta http-equiv="Expires" content="0" />
+  <title>{% block title %}OhJob{% endblock %}</title>
+  <link rel="stylesheet" href="/static/styles.css?v={{ app_version }}" />
+  <script src="https://unpkg.com/htmx.org@1.9.12"></script>
+</head>
+<body>
+  <header class="topbar">
+    <h1>OhJob</h1>
+    <nav>
+      <a href="/">Dashboard</a>
+      <a href="/profile">Profile</a>
+      <a href="/postings">Postings</a>
+      <a href="/resumes">Resumes</a>
+      <a href="/settings">Settings</a>
+      <a href="/login">Login</a>
+      <form class="nav-form" method="post" action="/logout">
+        <button class="nav-button" type="submit">Logout</button>
+      </form>
+    </nav>
+  </header>
+  <main>
+    {% block content %}{% endblock %}
+  </main>
+  <script>
+    (() => {
+      const currentVersion = "{{ app_version }}";
+      const intervalMs = 15000;
+
+      async function checkVersion() {
+        try {
+          const res = await fetch("/version", { cache: "no-store" });
+          if (!res.ok) return;
+          const body = await res.json();
+          if (body && body.version && body.version !== currentVersion) {
+            window.location.reload();
+          }
+        } catch (_) {}
+      }
+
+      setInterval(checkVersion, intervalMs);
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,277 @@
+{
+  "ats": [
+    {
+      "id": "greenhouse",
+      "label": "Greenhouse",
+      "posting_sync_supported": true,
+      "form_dry_run_supported": true,
+      "host_suffixes": [
+        "boards.greenhouse.io",
+        "job-boards.greenhouse.io",
+        "greenhouse.io",
+        "greenhouse.com"
+      ],
+      "path_keywords": [
+        "greenhouse"
+      ],
+      "example_source_urls": [
+        "https://boards.greenhouse.io/company",
+        "https://job-boards.greenhouse.io/company"
+      ],
+      "slug_source_templates": [
+        "https://boards.greenhouse.io/{slug}",
+        "https://job-boards.greenhouse.io/{slug}"
+      ],
+      "search_templates": [
+        "{company} greenhouse jobs",
+        "{company} greenhouse careers"
+      ]
+    },
+    {
+      "id": "lever",
+      "label": "Lever",
+      "posting_sync_supported": true,
+      "form_dry_run_supported": true,
+      "host_suffixes": [
+        "jobs.lever.co",
+        "lever.co"
+      ],
+      "path_keywords": [
+        "lever"
+      ],
+      "example_source_urls": [
+        "https://jobs.lever.co/company"
+      ],
+      "slug_source_templates": [
+        "https://jobs.lever.co/{slug}"
+      ],
+      "search_templates": [
+        "{company} lever jobs",
+        "{company} lever careers"
+      ]
+    },
+    {
+      "id": "ashby",
+      "label": "Ashby",
+      "posting_sync_supported": true,
+      "form_dry_run_supported": true,
+      "host_suffixes": [
+        "jobs.ashbyhq.com",
+        "ashbyhq.com"
+      ],
+      "path_keywords": [
+        "ashby"
+      ],
+      "example_source_urls": [
+        "https://jobs.ashbyhq.com/company"
+      ],
+      "slug_source_templates": [
+        "https://jobs.ashbyhq.com/{slug}"
+      ],
+      "search_templates": [
+        "{company} ashby jobs",
+        "{company} ashby careers"
+      ]
+    },
+    {
+      "id": "indeed",
+      "label": "Indeed",
+      "posting_sync_supported": true,
+      "form_dry_run_supported": true,
+      "host_suffixes": [
+        "indeed.com"
+      ],
+      "path_keywords": [
+        "indeed"
+      ],
+      "example_source_urls": [
+        "https://www.indeed.com/jobs?q=backend+engineer&l=Remote"
+      ],
+      "slug_source_templates": [],
+      "search_templates": [
+        "{company} site:indeed.com jobs"
+      ]
+    },
+    {
+      "id": "workday",
+      "label": "Workday",
+      "posting_sync_supported": true,
+      "form_dry_run_supported": true,
+      "host_suffixes": [
+        "myworkdayjobs.com",
+        "workday.com"
+      ],
+      "path_keywords": [
+        "myworkdayjobs",
+        "workdayjobs"
+      ],
+      "example_source_urls": [
+        "https://company.wd1.myworkdayjobs.com/Careers"
+      ],
+      "slug_source_templates": [],
+      "search_templates": [
+        "{company} workday jobs",
+        "{company} myworkdayjobs"
+      ]
+    },
+    {
+      "id": "smartrecruiters",
+      "label": "SmartRecruiters",
+      "posting_sync_supported": true,
+      "form_dry_run_supported": true,
+      "host_suffixes": [
+        "smartrecruiters.com"
+      ],
+      "path_keywords": [
+        "smartrecruiters"
+      ],
+      "example_source_urls": [
+        "https://jobs.smartrecruiters.com/company"
+      ],
+      "slug_source_templates": [
+        "https://jobs.smartrecruiters.com/{slug}"
+      ],
+      "search_templates": [
+        "{company} smartrecruiters jobs",
+        "{company} smartrecruiters careers"
+      ]
+    },
+    {
+      "id": "icims",
+      "label": "iCIMS",
+      "posting_sync_supported": true,
+      "form_dry_run_supported": true,
+      "host_suffixes": [
+        "icims.com"
+      ],
+      "path_keywords": [
+        "icims"
+      ],
+      "example_source_urls": [
+        "https://careers-company.icims.com/jobs/search?ss=1"
+      ],
+      "slug_source_templates": [],
+      "search_templates": [
+        "{company} icims jobs",
+        "{company} icims careers"
+      ]
+    },
+    {
+      "id": "jobvite",
+      "label": "Jobvite",
+      "posting_sync_supported": true,
+      "form_dry_run_supported": true,
+      "host_suffixes": [
+        "jobvite.com"
+      ],
+      "path_keywords": [
+        "jobvite"
+      ],
+      "example_source_urls": [
+        "https://jobs.jobvite.com/company"
+      ],
+      "slug_source_templates": [
+        "https://jobs.jobvite.com/{slug}",
+        "https://apply.jobvite.com/{slug}"
+      ],
+      "search_templates": [
+        "{company} jobvite jobs",
+        "{company} jobvite careers"
+      ]
+    },
+    {
+      "id": "workable",
+      "label": "Workable",
+      "posting_sync_supported": true,
+      "form_dry_run_supported": true,
+      "host_suffixes": [
+        "workable.com"
+      ],
+      "path_keywords": [
+        "workable"
+      ],
+      "example_source_urls": [
+        "https://apply.workable.com/company"
+      ],
+      "slug_source_templates": [
+        "https://apply.workable.com/{slug}"
+      ],
+      "search_templates": [
+        "{company} workable jobs",
+        "{company} workable careers"
+      ]
+    },
+    {
+      "id": "recruitee",
+      "label": "Recruitee",
+      "posting_sync_supported": true,
+      "form_dry_run_supported": true,
+      "host_suffixes": [
+        "recruitee.com"
+      ],
+      "path_keywords": [
+        "recruitee"
+      ],
+      "example_source_urls": [
+        "https://company.recruitee.com/"
+      ],
+      "slug_source_templates": [
+        "https://{slug}.recruitee.com/"
+      ],
+      "search_templates": [
+        "{company} recruitee jobs",
+        "{company} recruitee careers"
+      ]
+    },
+    {
+      "id": "teamtailor",
+      "label": "Teamtailor",
+      "posting_sync_supported": true,
+      "form_dry_run_supported": true,
+      "host_suffixes": [
+        "teamtailor.com"
+      ],
+      "path_keywords": [
+        "teamtailor"
+      ],
+      "example_source_urls": [
+        "https://jobs.company.teamtailor.com/jobs"
+      ],
+      "slug_source_templates": [
+        "https://jobs.{slug}.teamtailor.com/jobs"
+      ],
+      "search_templates": [
+        "{company} teamtailor jobs",
+        "{company} teamtailor careers"
+      ]
+    },
+    {
+      "id": "personio",
+      "label": "Personio",
+      "posting_sync_supported": true,
+      "form_dry_run_supported": true,
+      "host_suffixes": [
+        "jobs.personio.de",
+        "jobs.personio.com",
+        "personio.de",
+        "personio.com",
+        "recruiting-portal.com"
+      ],
+      "path_keywords": [
+        "personio",
+        "recruiting-portal"
+      ],
+      "example_source_urls": [
+        "https://company.jobs.personio.de/"
+      ],
+      "slug_source_templates": [
+        "https://{slug}.jobs.personio.de/",
+        "https://{slug}.jobs.personio.com/"
+      ],
+      "search_templates": [
+        "{company} personio jobs",
+        "{company} personio careers"
+      ]
+    }
+  ]
+}

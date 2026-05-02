@@ -1,0 +1,50 @@
+version: "3.3"
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: ohjob
+      POSTGRES_PASSWORD: ohjob_dev_password
+      POSTGRES_DB: ohjob
+    ports:
+      - "${PG_PORT:-5432}:5432"
+    volumes:
+      - pg_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ohjob -d ohjob"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        INSTALL_TECTONIC: "${INSTALL_TECTONIC:-false}"
+    depends_on:
+      - postgres
+    env_file:
+      - .env.example
+    environment:
+      DATABASE_URL: postgres://ohjob:ohjob_dev_password@postgres:5432/ohjob
+      APP_ADDR: 0.0.0.0:3000
+      EXPORT_DIR: /app/artifacts/exports
+    ports:
+      - "${WEB_PORT:-3000}:3000"
+    volumes:
+      - ./artifacts:/app/artifacts
+
+  pgadmin:
+    image: dpage/pgadmin4
+    environment:
+      PGADMIN_DEFAULT_EMAIL: admin@local
+      PGADMIN_DEFAULT_PASSWORD: admin
+    ports:
+      - "${PGADMIN_PORT:-5050}:80"
+    depends_on:
+      - postgres
+
+volumes:
+  pg_data:

@@ -1,0 +1,235 @@
+{
+  "sources": [
+    {
+      "adapter": "greenhouse",
+      "company": "Ever",
+      "source_url": "https://job-boards.greenhouse.io/ever",
+      "notes": "Isolated live validation pass on April 29, 2026."
+    },
+    {
+      "adapter": "greenhouse",
+      "company": "Vercel",
+      "source_url": "https://job-boards.greenhouse.io/vercel",
+      "notes": "Verified direct Greenhouse board root."
+    },
+    {
+      "adapter": "greenhouse",
+      "company": "Figma",
+      "source_url": "https://boards.greenhouse.io/figma",
+      "notes": "Verified first-party careers redirect that exposes Greenhouse application links."
+    },
+    {
+      "adapter": "lever",
+      "company": "Quest Analytics",
+      "source_url": "https://jobs.lever.co/questanalytics",
+      "expected_apply_hop": "/apply",
+      "notes": "Job detail page needs one apply hop before fields are visible."
+    },
+    {
+      "adapter": "lever",
+      "company": "Mistral AI",
+      "source_url": "https://jobs.lever.co/mistral",
+      "expected_apply_hop": "/apply",
+      "notes": "Verified by live headless resolver and form hop check."
+    },
+    {
+      "adapter": "lever",
+      "company": "Alignerr",
+      "source_url": "https://jobs.lever.co/labelbox",
+      "expected_apply_hop": "/apply",
+      "notes": "Live Lever board title is Alignerr even though the slug is labelbox."
+    },
+    {
+      "adapter": "ashby",
+      "company": "DeepL",
+      "source_url": "https://jobs.ashbyhq.com/DeepL",
+      "expected_apply_hop": "/application",
+      "notes": "Verified public Ashby board."
+    },
+    {
+      "adapter": "ashby",
+      "company": "Ashby",
+      "source_url": "https://jobs.ashbyhq.com/ashby",
+      "expected_apply_hop": "/application",
+      "notes": "Live headless check confirmed /application hop before fields render."
+    },
+    {
+      "adapter": "ashby",
+      "company": "Retool",
+      "source_url": "https://jobs.ashbyhq.com/Retool",
+      "expected_apply_hop": "/application",
+      "notes": "Verified public Ashby board."
+    },
+    {
+      "adapter": "indeed",
+      "company": "Indeed Search (Rust Backend Engineer)",
+      "source_url": "https://www.indeed.com/jobs?q=rust+backend+engineer&l=Remote",
+      "indeed_query": "rust backend engineer",
+      "indeed_location": "Remote",
+      "notes": "Known Cloudflare challenge sample."
+    },
+    {
+      "adapter": "indeed",
+      "company": "Indeed Search (Software Engineer)",
+      "source_url": "https://www.indeed.com/jobs?q=software+engineer&l=Remote",
+      "indeed_query": "software engineer",
+      "indeed_location": "Remote",
+      "notes": "Known Cloudflare challenge sample."
+    },
+    {
+      "adapter": "indeed",
+      "company": "Indeed Search (Data Scientist)",
+      "source_url": "https://www.indeed.com/jobs?q=data+scientist&l=Remote",
+      "indeed_query": "data scientist",
+      "indeed_location": "Remote",
+      "notes": "Known Cloudflare challenge sample."
+    },
+    {
+      "adapter": "workday",
+      "company": "Target",
+      "source_url": "https://target.wd5.myworkdayjobs.com/targetcareers",
+      "notes": "Verified direct Workday board root; static HTML did not expose job links."
+    },
+    {
+      "adapter": "workday",
+      "company": "CVS Health",
+      "source_url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers",
+      "notes": "Verified direct Workday board root; static HTML did not expose job links."
+    },
+    {
+      "adapter": "workday",
+      "company": "Dow",
+      "source_url": "https://dow.wd1.myworkdayjobs.com/ExternalCareers",
+      "notes": "Verified direct Workday board root; static HTML did not expose job links."
+    },
+    {
+      "adapter": "smartrecruiters",
+      "company": "Canva",
+      "source_url": "https://careers.smartrecruiters.com/Canva",
+      "expected_apply_hop": "oneclick-ui",
+      "notes": "Verified public SmartRecruiters careers page."
+    },
+    {
+      "adapter": "smartrecruiters",
+      "company": "HelloFresh",
+      "source_url": "https://careers.smartrecruiters.com/HelloFresh",
+      "expected_apply_hop": "oneclick-ui",
+      "notes": "Verified public SmartRecruiters careers page."
+    },
+    {
+      "adapter": "smartrecruiters",
+      "company": "Visa",
+      "source_url": "https://careers.smartrecruiters.com/Visa",
+      "expected_apply_hop": "oneclick-ui",
+      "notes": "Static HTML exposed /jobs/ paths on the public careers page."
+    },
+    {
+      "adapter": "icims",
+      "company": "Microsoft",
+      "source_url": "https://jobs-microsoft.icims.com/jobs/search?ss=1",
+      "notes": "Verified direct iCIMS search page."
+    },
+    {
+      "adapter": "icims",
+      "company": "USAP",
+      "source_url": "https://careers-usap.icims.com/jobs/search?ss=1",
+      "notes": "Verified direct iCIMS search page."
+    },
+    {
+      "adapter": "icims",
+      "company": "Ulta Beauty",
+      "source_url": "https://fdcnmcareers-ulta.icims.com/jobs/search?ss=1",
+      "notes": "Verified third-party direct iCIMS search page."
+    },
+    {
+      "adapter": "jobvite",
+      "company": "Security Finance",
+      "source_url": "https://jobs.jobvite.com/careers/securityfinance/jobs",
+      "notes": "Verified public Jobvite careers/jobs board with visible /job/ links."
+    },
+    {
+      "adapter": "jobvite",
+      "company": "Biote",
+      "source_url": "https://jobs.jobvite.com/biote",
+      "notes": "Verified public Jobvite board with visible /job/ links."
+    },
+    {
+      "adapter": "jobvite",
+      "company": "Point of Rental Software",
+      "source_url": "https://jobs.jobvite.com/careers/pointofrental/jobs",
+      "notes": "Verified public Jobvite careers/jobs board with visible /job/ links."
+    },
+    {
+      "adapter": "workable",
+      "company": "OysterHR",
+      "source_url": "https://apply.workable.com/oysterhr/",
+      "notes": "Verified Workable current openings page; raw HTML did not expose /j/ links."
+    },
+    {
+      "adapter": "workable",
+      "company": "Hotjar",
+      "source_url": "https://apply.workable.com/hotjar/",
+      "notes": "Verified Workable current openings page; raw HTML did not expose /j/ links."
+    },
+    {
+      "adapter": "workable",
+      "company": "SEMrush",
+      "source_url": "https://apply.workable.com/semrush/",
+      "notes": "Verified Workable current openings page; raw HTML did not expose /j/ links."
+    },
+    {
+      "adapter": "recruitee",
+      "company": "Auditdata",
+      "source_url": "https://auditdata.recruitee.com/",
+      "notes": "Verified public Recruitee board with visible /o/ links."
+    },
+    {
+      "adapter": "recruitee",
+      "company": "Sword Group",
+      "source_url": "https://swordtech.recruitee.com/open-positions",
+      "notes": "Verified public Recruitee open-positions board with visible /o/ links."
+    },
+    {
+      "adapter": "recruitee",
+      "company": "Full Creative",
+      "source_url": "https://fullcreative.recruitee.com/open-positions",
+      "notes": "Verified public Recruitee open-positions board with visible /o/ links."
+    },
+    {
+      "adapter": "teamtailor",
+      "company": "Teamtailor",
+      "source_url": "https://career.teamtailor.com/jobs",
+      "notes": "Verified public Teamtailor jobs list."
+    },
+    {
+      "adapter": "teamtailor",
+      "company": "Sessions",
+      "source_url": "https://sessions.teamtailor.com/jobs",
+      "notes": "Verified public Teamtailor jobs list."
+    },
+    {
+      "adapter": "teamtailor",
+      "company": "Fully",
+      "source_url": "https://fully.teamtailor.com/jobs",
+      "notes": "Verified public Teamtailor jobs list."
+    },
+    {
+      "adapter": "personio",
+      "company": "Timify",
+      "source_url": "https://timify.jobs.personio.de/",
+      "notes": "Verified public Personio board with visible /job/ links."
+    },
+    {
+      "adapter": "personio",
+      "company": "Getsafe",
+      "source_url": "https://getsafe.jobs.personio.de/",
+      "notes": "Verified public Personio board with visible /job/ links."
+    },
+    {
+      "adapter": "personio",
+      "company": "7Mind",
+      "source_url": "https://7mind.jobs.personio.de/",
+      "notes": "Verified public Personio board with visible /job/ links."
+    }
+  ]
+}

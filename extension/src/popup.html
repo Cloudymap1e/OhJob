@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OhJob</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main class="popup">
+    <h1>OhJob</h1>
+    <p id="status" class="status">Loading…</p>
+
+    <section class="card">
+      <label>Backend URL <input id="backendUrl" type="url" value="http://localhost:3000" /></label>
+      <label>Email <input id="email" type="email" autocomplete="email" /></label>
+      <label>Password <input id="password" type="password" autocomplete="current-password" /></label>
+      <div class="row">
+        <button id="login">Login</button>
+        <button id="register">Register</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <label>Automation stage
+        <select id="stage">
+          <option value="0">Stage 0 — detect only</option>
+          <option value="1" selected>Stage 1 — review fill</option>
+          <option value="2">Stage 2 — one-click fill (submit disabled)</option>
+          <option value="3">Stage 3 — autopilot preview (submit disabled)</option>
+        </select>
+      </label>
+      <label class="checkbox"><input id="aiFallback" type="checkbox" /> Opt-in AI mapping fallback</label>
+      <div class="row">
+        <button id="detect">Detect</button>
+        <button id="draft">Draft fills</button>
+        <button id="fill">Fill reviewed</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Suggestions</h2>
+      <div id="draftMeta" class="meta-box">Generate a draft to select evidence and create a tailored resume.</div>
+      <button id="downloadResume" disabled>Download tailored resume PDF</button>
+      <ul id="suggestions"></ul>
+      <h2>Skipped</h2>
+      <ul id="skipped"></ul>
+    </section>
+  </main>
+  <script type="module" src="./popup.js"></script>
+</body>
+</html>

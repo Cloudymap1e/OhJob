@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block title %}Resumes | OhJob{% endblock %}
+{% block content %}
+<section class="panel">
+  <h2>Resume Library</h2>
+  <p class="subtle">Select a resume option to open a 2-column source/compiled view.</p>
+
+  <div class="resume-options">
+    {% for r in resumes %}
+    <article class="resume-option">
+      <div class="resume-option-head">
+        <h3>{{ r.preset }}</h3>
+        <span class="status-pill">{{ r.status }}</span>
+      </div>
+      <p class="meta-line"><strong>ID:</strong> {{ r.id }}</p>
+      <p class="meta-line"><strong>Created:</strong> {{ r.created_at }}</p>
+      <a class="button-link" href="/resumes/{{ r.id }}">Open Source + Compiled View</a>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}

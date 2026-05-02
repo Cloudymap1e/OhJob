@@ -1,0 +1,40 @@
+[workspace]
+members = [
+  "app-web",
+  "tailor-core",
+  "profile-ingest",
+  "exporter",
+]
+resolver = "2"
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+version = "0.1.0"
+authors = ["Cloudymap1e"]
+
+[workspace.dependencies]
+anyhow = "1"
+argon2 = "0.5"
+base64 = "0.22"
+rand = "0.8"
+sha2 = "0.10"
+askama = "0.12"
+async-trait = "0.1"
+axum = { version = "0.7", features = ["multipart"] }
+chrono = { version = "0.4", features = ["serde"] }
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls", "gzip", "cookies"] }
+scraper = "0.20"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+serde_yaml = "0.9"
+sqlx = { version = "0.8", default-features = false, features = ["runtime-tokio-rustls", "postgres", "chrono", "uuid", "json", "migrate", "macros"] }
+thiserror = "1"
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "process", "fs"] }
+tower = "0.5"
+tower-http = { version = "0.6", features = ["trace", "fs", "cors"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter", "fmt"] }
+uuid = { version = "1", features = ["serde", "v4"] }
+url = "2"
+dotenvy = "0.15"

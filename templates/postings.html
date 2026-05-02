@@ -1,0 +1,91 @@
+{% extends "base.html" %}
+{% block title %}Postings | OhJob{% endblock %}
+{% block content %}
+<section class="panel">
+  <h2>Company Postings</h2>
+  <p class="subtle">Paste official company careers/ATS pages, add company names for URL discovery, or run an Indeed role + location search. Sync discovers links only; it does not submit applications.</p>
+  <form method="post" action="/postings/sync" class="stacked-form">
+    <label for="sources"><strong>Sources</strong></label>
+    <textarea id="sources" name="sources" rows="7" placeholder="{{ sources_input }}"></textarea>
+    <p class="subtle">One source per line, formatted as <code>Company | https://jobs.lever.co/company</code>.</p>
+
+    <label for="companies"><strong>Companies for URL discovery</strong></label>
+    <textarea id="companies" name="companies" rows="4" placeholder="{{ companies_input }}"></textarea>
+    <p class="subtle">One company per line, optionally <code>Company | company.com</code> to give the resolver a first-party website hint.</p>
+
+    <label for="indeed_query"><strong>Indeed role / keywords</strong></label>
+    <input id="indeed_query" name="indeed_query" type="text" placeholder="rust backend engineer" />
+
+    <label for="indeed_location"><strong>Indeed location</strong></label>
+    <input id="indeed_location" name="indeed_location" type="text" placeholder="Remote or New York, NY" />
+    <p class="subtle">Indeed sync uses the configured headless crawler and optional proxy settings.</p>
+    <button type="submit">Sync Postings</button>
+  </form>
+</section>
+
+<section class="panel">
+  <h2>Supported ATS matrix</h2>
+  <div class="posting-list">
+    {% for entry in support_entries %}
+    <article class="posting-card">
+      <div class="posting-card-head">
+        <div>
+          <h3>{{ entry.label }}</h3>
+          <p class="meta-line"><strong>Adapter:</strong> {{ entry.id }}</p>
+        </div>
+        <span class="status-pill">
+          {% if entry.posting_sync_supported %}posting sync{% else %}manual only{% endif %}
+          ·
+          {% if entry.form_dry_run_supported %}dry-run{% else %}n/a{% endif %}
+        </span>
+      </div>
+      {% if entry.example_source_urls.len() > 0 %}
+      <p class="meta-line"><strong>Example sources:</strong></p>
+      <ul class="subtle">
+        {% for example in entry.example_source_urls %}
+        <li><code>{{ example }}</code></li>
+        {% endfor %}
+      </ul>
+      {% endif %}
+    </article>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="panel">
+  <h2>Aggregated Links</h2>
+  {% if postings.len() == 0 %}
+    <p class="subtle">No postings synced yet.</p>
+  {% else %}
+    <div class="posting-list">
+      {% for posting in postings %}
+      <article class="posting-card">
+        <div class="posting-card-head">
+          <div>
+            <h3>{{ posting.title }}</h3>
+            <p class="meta-line"><strong>Company:</strong> {{ posting.company }}</p>
+          </div>
+          <span class="status-pill">{{ posting.status }}</span>
+        </div>
+        <p class="meta-line"><strong>Source:</strong> <a href="{{ posting.source_url }}" target="_blank" rel="noreferrer">{{ posting.source_url }}</a></p>
+        <p class="meta-line"><strong>Adapter:</strong> {{ posting.adapter }}</p>
+        <p class="meta-line"><strong>Last seen:</strong> {{ posting.last_seen_at }}</p>
+        <div class="actions-row">
+          <a class="button-link" href="{{ posting.apply_url }}" target="_blank" rel="noreferrer">Apply Page</a>
+          {% if posting.can_ingest() %}
+          <form method="post" action="/postings/{{ posting.id }}/ingest">
+            <button type="submit">Ingest</button>
+          </form>
+          {% endif %}
+          {% if posting.can_generate() %}
+          <form method="post" action="/postings/{{ posting.id }}/generate">
+            <button type="submit">Generate Resume</button>
+          </form>
+          {% endif %}
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  {% endif %}
+</section>
+{% endblock %}

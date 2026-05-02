@@ -1,0 +1,37 @@
+{
+  "total": 2,
+  "results": [
+    {
+      "id": 5338902,
+      "shortcode": "F85BAC556B",
+      "title": "Nerf Herder",
+      "remote": false,
+      "location": {
+        "country": "United States",
+        "countryCode": "US",
+        "city": "New York",
+        "region": "New York"
+      },
+      "state": "published",
+      "isInternal": false,
+      "language": "en",
+      "department": []
+    },
+    {
+      "id": 5338903,
+      "shortcode": "ABC123DEF4",
+      "title": "Support Engineer",
+      "remote": true,
+      "location": {
+        "country": "Spain",
+        "countryCode": "ES",
+        "city": "Madrid",
+        "region": "Madrid"
+      },
+      "state": "published",
+      "isInternal": false,
+      "language": "en",
+      "department": []
+    }
+  ]
+}

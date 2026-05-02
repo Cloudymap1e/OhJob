@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block title %}Settings | OhJob{% endblock %}
+{% block content %}
+<section class="panel">
+  <h2>Runtime Settings</h2>
+  <p>LLM enabled: <strong>{{ llm_enabled }}</strong></p>
+  <p>Tectonic binary: <code>{{ tectonic_bin }}</code></p>
+</section>
+{% endblock %}

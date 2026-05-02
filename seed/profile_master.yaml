@@ -1,0 +1,34 @@
+full_name: Alex Morgan
+preferred_name: Alex
+email: alex@example.test
+phone: "+1 555 010 1000"
+linkedin: "https://www.linkedin.com/in/example-profile"
+github: "https://github.com/example"
+items:
+  - item_type: experience
+    title: Sample Backend Platform
+    body_en: Built a Rust web service with PostgreSQL persistence, deterministic ranking, and background job ingestion for a demo application workflow.
+    body_zh: 构建了一个示例 Rust Web 服务，包含 PostgreSQL 持久化、确定性排序和后台任务导入流程。
+    evidence: Demo project metrics are synthetic and safe for public examples.
+    impact_score: 0.8
+    tags: [rust, axum, postgres, backend]
+    date_range: "2025 - Present"
+    priority: 5
+  - item_type: project
+    title: Review-first Autofill Companion
+    body_en: Implemented a browser extension flow that detects application fields, requests a draft from the backend, and requires human review before filling.
+    body_zh: 实现了浏览器扩展流程，用于识别申请表单字段、向后端请求草稿，并在填充前要求人工审核。
+    evidence: Uses synthetic data and avoids automatic submission.
+    impact_score: 0.7
+    tags: [browser-extension, privacy, review]
+    date_range: "2025"
+    priority: 4
+  - item_type: education
+    title: Example University
+    body_en: B.S. in Computer Science, coursework in distributed systems and databases.
+    body_zh: 计算机科学本科，课程方向包括分布式系统和数据库。
+    evidence: Public sample education entry.
+    impact_score: 0.4
+    tags: [education, computer-science]
+    date_range: "2021 - 2025"
+    priority: 3

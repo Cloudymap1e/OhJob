@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block title %}Profile | OhJob{% endblock %}
+{% block content %}
+<section class="panel">
+  <h2>Profile Completeness</h2>
+  <p>{{ data.completeness_score }} / 100</p>
+</section>
+
+<section class="panel">
+  <h2>Profile Items</h2>
+  <table>
+    <thead>
+      <tr><th>Type</th><th>Title</th><th>Impact</th><th>Tags</th></tr>
+    </thead>
+    <tbody>
+      {% for item in data.items %}
+      <tr>
+        <td>{{ item.item_type_label() }}</td>
+        <td>{{ item.title }}</td>
+        <td>{{ item.impact_score }}</td>
+        <td>{{ item.tags|join(", ") }}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</section>
+
+<section class="panel">
+  <h3>Import Profile</h3>
+  <p>POST YAML + Markdown notes to <code>/profile/import</code>.</p>
+</section>
+{% endblock %}
